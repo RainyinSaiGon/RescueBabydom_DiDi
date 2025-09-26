@@ -1,0 +1,11 @@
+{
+    "asset": "c979344700a84214184e79224ba20614",
+    "fileName": "01996055-39f7-763d-9a3b-20c47dfbc80a.pose.json",
+    "prompt": "a vibrating motion animation for a button to indicate it should be pressed",
+    "negativePrompt": "",
+    "model": "a9c27ca4-3ec9-43e8-96cd-ee891aba64c5",
+    "modelName": "Text to Motion",
+    "customSeed": 641063417,
+    "w3CTraceId": "54fc2651a785a3443d17d1b134d3b4bc",
+    "isTrimmed": false
+}
